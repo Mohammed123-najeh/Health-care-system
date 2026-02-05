@@ -1,4 +1,70 @@
-<!-- 6a1764b5-d5a8-4f3e-add2-3886c9be3434 34be46b7-ae03-45c1-852b-530ee3440043 -->
+---
+name: Medical Report Analysis Feature Implementation Plan
+overview: ""
+todos:
+  - id: d52115ef-c2f6-457f-ae11-de752cc02139
+    content: Complete lab_reports migration with all required columns
+    status: pending
+  - id: 2bc28b26-b32c-43f5-b58f-efad8f5cac94
+    content: Add AWS and OpenAI credentials to .env file
+    status: pending
+  - id: 3bae9e76-012c-4707-9a52-7076c1126afa
+    content: Install AWS SDK and configure S3 in filesystems.php
+    status: pending
+  - id: 46765add-5bb6-46d8-a892-6e93feb19b59
+    content: Create LabReport model with relationships and JSON casting
+    status: pending
+  - id: 0d10aab9-fecc-4050-a0e1-9e6109c98f9c
+    content: Create OpenAIService for GPT-4 Vision API integration
+    status: pending
+  - id: 7a222d54-3ed0-456e-a13e-06eeef73bb5f
+    content: Create LabReportController with upload, analyze, list, detail, delete methods
+    status: pending
+  - id: 085db9d0-4bdd-4844-8a23-14e56ed7e315
+    content: Add API routes for lab reports endpoints
+    status: pending
+  - id: 1617afe0-8710-496d-a14b-aa23275d049e
+    content: Install expo-image-picker and expo-document-picker
+    status: pending
+  - id: b511ddd8-f3f6-41ea-8573-49915375bc8f
+    content: Update api.jsx with file upload support (FormData)
+    status: pending
+  - id: b4e2f058-7a92-4bb4-a788-7cf97d2165ee
+    content: Create labReportService.jsx for all report operations
+    status: pending
+  - id: 6fca59c0-597e-4d31-b8f9-a2e1073a7467
+    content: Create Sidebar component with navigation and animation
+    status: pending
+  - id: 13e78052-3e14-4455-84d3-9e8145cf6d14
+    content: Update home.jsx to include sidebar with hamburger menu
+    status: pending
+  - id: ecf9f9a1-8863-405d-b483-4f7097d8ce65
+    content: Create reports.jsx screen to display user's reports list
+    status: pending
+  - id: f6d550a3-e668-4963-9231-558a8abfe72f
+    content: Create upload-report.jsx with camera and file picker
+    status: pending
+  - id: e3e28d36-101f-42cf-9c22-db6a75b2b121
+    content: Create report-detail.jsx with summary and recommendations display
+    status: pending
+  - id: 7a37847c-bb03-48b7-aa6c-5eb3e1585679
+    content: Create ReportCard, SummaryCard, and RecommendationCard components
+    status: pending
+  - id: b09a88a2-a0af-411a-8069-178783474f6c
+    content: Run php artisan migrate to create lab_reports table
+    status: pending
+  - id: 31649350-5e2d-40cc-a435-284a8f59fe9f
+    content: Test file upload flow from mobile to S3
+    status: pending
+  - id: f24d2257-8c72-4e12-952b-96fdab60eac6
+    content: Test OpenAI analysis with sample lab report
+    status: pending
+  - id: 7c0aec9f-620a-4712-aae6-11c63c5c5223
+    content: Test complete UI flow from upload to viewing recommendations
+    status: pending
+isProject: false
+---
+
 # Medical Report Analysis Feature Implementation Plan
 
 ## Overview
@@ -259,26 +325,3 @@ Format response as JSON:
 - Test report list pagination
 - Test delete functionality
 - Test unauthorized access prevention
-
-### To-dos
-
-- [ ] Complete lab_reports migration with all required columns
-- [ ] Add AWS and OpenAI credentials to .env file
-- [ ] Install AWS SDK and configure S3 in filesystems.php
-- [ ] Create LabReport model with relationships and JSON casting
-- [ ] Create OpenAIService for GPT-4 Vision API integration
-- [ ] Create LabReportController with upload, analyze, list, detail, delete methods
-- [ ] Add API routes for lab reports endpoints
-- [ ] Install expo-image-picker and expo-document-picker
-- [ ] Update api.jsx with file upload support (FormData)
-- [ ] Create labReportService.jsx for all report operations
-- [ ] Create Sidebar component with navigation and animation
-- [ ] Update home.jsx to include sidebar with hamburger menu
-- [ ] Create reports.jsx screen to display user's reports list
-- [ ] Create upload-report.jsx with camera and file picker
-- [ ] Create report-detail.jsx with summary and recommendations display
-- [ ] Create ReportCard, SummaryCard, and RecommendationCard components
-- [ ] Run php artisan migrate to create lab_reports table
-- [ ] Test file upload flow from mobile to S3
-- [ ] Test OpenAI analysis with sample lab report
-- [ ] Test complete UI flow from upload to viewing recommendations

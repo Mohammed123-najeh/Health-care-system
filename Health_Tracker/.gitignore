@@ -1,0 +1,32 @@
+# Root level gitignore
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (will be in frontend)
+node_modules/
+
+# Vendor (will be in backend)
+vendor/
+
+# Build outputs
+dist/
+build/

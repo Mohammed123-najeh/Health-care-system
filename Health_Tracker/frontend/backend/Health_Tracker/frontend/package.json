@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "expo-image-manipulator": "~13.0.3"
+  }
+}
